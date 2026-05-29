@@ -1,0 +1,203 @@
+.pc-cell {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 8px 6px;
+  min-height: 90px;
+  background: var(--t-bg);
+  transition: all 0.2s;
+}
+
+.pc-cell.current-dx {
+  background: rgba(147, 51, 234, 0.08);
+  box-shadow: inset 4px 0 0 rgba(147, 51, 234, 0.7);
+}
+
+.pc-cell.selected {
+  background: rgba(37, 99, 235, 0.18);
+  box-shadow: inset 0 0 0 2px rgba(37, 99, 235, 0.9);
+}
+
+.pc-cell.sanfang {
+  background: rgba(37, 99, 235, 0.09);
+  box-shadow: inset 0 0 0 1.5px rgba(37, 99, 235, 0.5);
+}
+
+.pc-cell.minggong {
+  background: rgba(212, 168, 67, 0.04);
+}
+
+.pc-daxian-age {
+  position: absolute;
+  top: 4px;
+  right: 6px;
+  font-size: 9px;
+  font-family: monospace;
+  color: var(--t-text3);
+  opacity: 0.75;
+}
+
+.pc-daxian-age.current {
+  color: rgb(192, 132, 252);
+  opacity: 1;
+}
+
+.pc-name-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 3px;
+  padding-right: 32px;
+}
+
+.pc-name {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  color: var(--t-text3);
+}
+
+.pc-name.ming {
+  color: rgb(245, 158, 11);
+}
+
+.pc-name.shen {
+  color: rgb(59, 130, 246);
+}
+
+.pc-badge {
+  font-size: 7px;
+  padding: 0 3px;
+  border-radius: 2px;
+  border: 1px solid;
+  line-height: 1.2;
+}
+
+.pc-badge-ming {
+  color: rgba(245, 158, 11, 0.8);
+  border-color: rgba(245, 158, 11, 0.3);
+}
+
+.pc-badge-shen {
+  color: rgba(59, 130, 246, 0.8);
+  border-color: rgba(59, 130, 246, 0.3);
+}
+
+.pc-ganzhi {
+  font-size: 9px;
+  font-family: monospace;
+  color: var(--t-text3);
+  opacity: 0.75;
+  margin-bottom: 4px;
+}
+
+.pc-stars {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+}
+
+.pc-empty {
+  font-size: 10px;
+  font-style: italic;
+  color: var(--t-text3);
+  opacity: 0.6;
+}
+
+.pc-star-row {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.pc-star-name {
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: -0.02em;
+  color: rgb(217, 170, 70);
+}
+
+.pc-star-name.bright {
+  color: rgb(252, 211, 77);
+}
+
+.pc-star-name.dim {
+  color: rgba(180, 120, 30, 0.8);
+}
+
+.pc-lucky {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 3px;
+}
+
+.pc-lucky-star {
+  font-size: 9px;
+  color: rgba(56, 189, 248, 0.7);
+  display: inline-flex;
+  align-items: center;
+}
+
+.pc-sha {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.pc-sha-star {
+  font-size: 9px;
+  color: rgba(248, 113, 113, 0.6);
+}
+
+.sihua-badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 8px;
+  padding: 0 4px;
+  border-radius: 999px;
+  border: 1px solid;
+  line-height: 1.4;
+  font-weight: bold;
+  margin-left: 2px;
+  flex-shrink: 0;
+}
+
+.sihua-badge.sihua-lu {
+  color: rgb(52, 211, 153);
+  background: rgba(52, 211, 153, 0.1);
+  border-color: rgba(52, 211, 153, 0.3);
+}
+
+.sihua-badge.sihua-quan {
+  color: rgb(96, 165, 250);
+  background: rgba(96, 165, 250, 0.1);
+  border-color: rgba(96, 165, 250, 0.3);
+}
+
+.sihua-badge.sihua-ke {
+  color: rgb(250, 204, 21);
+  background: rgba(250, 204, 21, 0.1);
+  border-color: rgba(250, 204, 21, 0.3);
+}
+
+.sihua-badge.sihua-ji {
+  color: rgb(248, 113, 113);
+  background: rgba(248, 113, 113, 0.1);
+  border-color: rgba(248, 113, 113, 0.3);
+}
+
+.sihua-badge.overlay {
+  border-style: dashed;
+  opacity: 0.8;
+}
+
+.sihua-badge.clickable {
+  cursor: pointer;
+}
+
+.sihua-label {
+  margin-right: 1px;
+  opacity: 0.7;
+}

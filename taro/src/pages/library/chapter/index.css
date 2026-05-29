@@ -1,0 +1,13 @@
+.lc-page { padding: 0 0 60px; }
+.lc-not-found { display: flex; align-items: center; justify-content: center; min-height: 60vh; color: var(--t-text3); font-size: 14px; }
+.lc-header { padding: 20px 16px; border-bottom: 1px solid var(--t-border); }
+.lc-book-title { font-size: 11px; color: var(--t-gold); letter-spacing: 0.1em; display: block; margin-bottom: 6px; }
+.lc-chapter-title { font-size: 22px; font-weight: 700; color: var(--t-text); display: block; }
+.lc-chapter-sub { font-size: 12px; color: var(--t-text3); display: block; margin-top: 4px; }
+.lc-paragraphs { padding: 16px; }
+.lc-paragraph { margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid var(--t-border); }
+.lc-paragraph-text { font-size: 14px; color: var(--t-text); line-height: 1.9; display: block; }
+.lc-translation { font-size: 12px; color: var(--t-text2); line-height: 1.7; display: block; margin-top: 8px; padding: 10px; background: rgba(184,146,42,0.04); border-radius: 8px; }
+.lc-ninote { font-size: 12px; color: var(--t-gold); line-height: 1.7; display: block; margin-top: 8px; padding: 8px 12px; background: rgba(184,146,42,0.06); border-radius: 8px; border-left: 2px solid var(--t-gold); }
+.lc-nav { display: flex; justify-content: space-between; padding: 16px; gap: 12px; }
+.lc-nav-btn { padding: 10px 20px; border: 1px solid var(--t-border); border-radius: 999px; font-size: 12px; color: var(--t-text3); }

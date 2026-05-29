@@ -1,0 +1,7 @@
+.legal-page { padding: 32px 20px 60px; }
+.legal-hero { text-align: center; margin-bottom: 28px; }
+.legal-title { font-size: 22px; font-weight: 700; color: var(--t-text); display: block; margin-bottom: 8px; letter-spacing: 0.1em; }
+.legal-date { font-size: 11px; color: var(--t-text3); display: block; }
+.legal-body { }
+.legal-section-title { font-size: 15px; font-weight: 600; color: var(--t-text); display: block; margin-top: 24px; margin-bottom: 8px; }
+.legal-text { font-size: 13px; color: var(--t-text2); line-height: 1.8; margin-bottom: 4px; display: block; }

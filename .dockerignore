@@ -1,0 +1,39 @@
+# 依赖目录
+node_modules/
+taro/node_modules/
+
+# 构建产物
+.next/
+taro/dist/
+
+# 日志文件
+*.log
+npm_install.log
+
+# 环境变量文件（在 Docker 中通过环境变量传递）
+.env
+.env.local
+.env.*
+
+# Docker 相关
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Git 相关
+.git/
+.gitignore
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 测试文件
+*.test.ts
+*.spec.ts
+__tests__/
+coverage/
+
+# 其他
+pnpm-lock.yaml
+package-lock.json

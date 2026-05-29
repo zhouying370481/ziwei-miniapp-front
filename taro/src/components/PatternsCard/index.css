@@ -1,0 +1,137 @@
+.pc-card {
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  background: var(--t-bg-card);
+  border: 1px solid var(--t-border);
+}
+
+.pc-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10px;
+  letter-spacing: 0.05em;
+  margin-bottom: 12px;
+  color: var(--t-text3);
+}
+
+.pc-header-dot {
+  color: var(--t-gold);
+  opacity: 0.6;
+}
+
+.pc-header-text {
+  flex: 1;
+}
+
+.pc-header-count {
+  font-size: 9px;
+  opacity: 0.75;
+}
+
+.pc-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pc-item {
+  background: rgba(255,255,255,0.03);
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.pc-item-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.pc-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+.dot-excellent { background: rgb(251, 191, 36); }
+.dot-good { background: rgb(56, 189, 248); }
+.dot-neutral { background: rgb(148, 163, 184); }
+.dot-caution { background: rgb(249, 115, 22); }
+
+.pc-pattern-name {
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.label-excellent { color: rgb(245, 158, 11); }
+.label-good { color: rgb(14, 165, 233); }
+.label-neutral { color: rgb(148, 163, 184); }
+.label-caution { color: rgb(249, 115, 22); }
+
+.pc-palaces {
+  display: flex;
+  gap: 4px;
+  margin-left: auto;
+}
+
+.pc-palace-tag {
+  font-size: 8px;
+  padding: 1px 4px;
+  border-radius: 999px;
+  border: 1px solid;
+}
+
+.badge-excellent { color: rgb(245, 158, 11); border-color: rgba(245, 158, 11, 0.25); }
+.badge-good { color: rgb(14, 165, 233); border-color: rgba(14, 165, 233, 0.25); }
+.badge-neutral { color: rgb(148, 163, 184); border-color: rgba(148, 163, 184, 0.2); }
+.badge-caution { color: rgb(249, 115, 22); border-color: rgba(249, 115, 22, 0.25); }
+
+.pc-desc {
+  font-size: 10px;
+  line-height: 1.5;
+  color: var(--t-text2);
+  padding-left: 12px;
+  display: block;
+}
+
+.pc-conditions {
+  margin-top: 6px;
+  padding-left: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.pc-condition {
+  font-size: 9px;
+  line-height: 1.5;
+  color: var(--t-text2);
+  opacity: 0.85;
+}
+
+.pc-condition-label {
+  color: var(--t-gold);
+  font-weight: 500;
+}
+
+.pc-condition-label-bonus {
+  color: rgb(52, 211, 153);
+  font-weight: 500;
+}
+
+.pc-condition-label-breaking {
+  color: rgb(249, 115, 22);
+  font-weight: 500;
+}
+
+.pc-source {
+  font-size: 9px;
+  margin-top: 4px;
+  padding-left: 12px;
+  color: var(--t-text3);
+  opacity: 0.5;
+  display: block;
+}

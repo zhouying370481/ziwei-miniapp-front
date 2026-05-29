@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+taro/node_modules/
+
+# Build outputs
+.next/
+.vercel/
+dist/
+taro/dist/
+taro/.swc/
+
+# Environment variables
+.env*
+!.env.example
+
+# Development tools
+*.tsbuildinfo
+.DS_Store
+npm_install.log
+
+# Lock files (project uses pnpm, ignore npm lock files)
+package-lock.json
+taro/package-lock.json
+yarn.lock
+
+# Old Prisma files (migrated to Drizzle)
+/lib/generated/prisma
+dev.db
+
+# Old data files (migrated to PostgreSQL)
+data/
+
+# WeChat DevTools config
+project.config.json
+project.private.config.json
+taro/project.config.json
+taro/project.private.config.json

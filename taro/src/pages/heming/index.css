@@ -1,0 +1,254 @@
+.hm-page {
+  padding: 0 0 60px;
+}
+
+
+.hm-error {
+  margin: 12px 16px;
+  padding: 10px 14px;
+  background: rgba(168, 50, 40, 0.06);
+  border: 1px solid rgba(168, 50, 40, 0.2);
+  border-radius: 8px;
+  font-size: 12px;
+  color: rgb(239, 68, 68);
+  text-align: center;
+}
+
+/* Form mode */
+.hm-form-view {
+  padding: 32px 16px 60px;
+}
+
+.hm-form-hero {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.hm-form-icon {
+  font-size: 36px;
+  color: var(--t-gold);
+  opacity: 0.12;
+  display: block;
+  line-height: 1;
+  margin-bottom: 14px;
+}
+
+.hm-form-h1 {
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  color: var(--t-text);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.hm-form-p {
+  font-size: 12px;
+  letter-spacing: 0.05em;
+  color: var(--t-text3);
+}
+
+.hm-forms-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.hm-form-col {
+  background: var(--t-bg-card);
+  border: 1px solid var(--t-border);
+  border-radius: 16px;
+  padding: 20px 16px;
+}
+
+.hm-submit {
+  width: 100%;
+  margin-top: 24px;
+  padding: 14px;
+  background: var(--t-gold);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  line-height: 1;
+  text-align: center;
+}
+
+.hm-submit.disabled {
+  opacity: 0.4;
+}
+
+/* Result mode */
+.hm-result-view {
+  padding: 16px;
+}
+
+.hm-analysis-card {
+  background: var(--t-bg-card);
+  border: 1px solid var(--t-border);
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.hm-analysis-header {
+  margin-bottom: 12px;
+}
+
+.hm-analysis-title {
+  font-size: 12px;
+  color: var(--t-gold);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+}
+
+.hm-ai-loading {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 12px;
+}
+
+.hm-ai-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--t-gold);
+  animation: hm-bounce 1s infinite;
+}
+
+.hm-ai-dot-2 { animation-delay: 150ms; }
+.hm-ai-dot-3 { animation-delay: 300ms; }
+
+@keyframes hm-bounce {
+  0%, 100% { opacity: 0.3; transform: translateY(0); }
+  50% { opacity: 1; transform: translateY(-3px); }
+}
+
+.hm-ai-loading-text {
+  font-size: 11px;
+  color: var(--t-text3);
+  margin-left: 4px;
+}
+
+/* AiContent */
+.hm-ai-content {
+  font-size: 12px;
+  color: var(--t-text2);
+  line-height: 1.8;
+  white-space: pre-wrap;
+}
+
+.hm-section-title {
+  display: block;
+  color: var(--t-gold);
+  font-weight: 600;
+  font-size: 13px;
+  margin-top: 16px;
+  margin-bottom: 6px;
+}
+
+.hm-section-gap {
+  height: 8px;
+}
+
+.hm-line {
+  display: block;
+}
+
+.hm-bold {
+  font-weight: 500;
+  color: var(--t-text);
+}
+
+/* Questions */
+.hm-questions-card {
+  background: var(--t-bg-card);
+  border: 1px solid var(--t-border);
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.hm-questions-title {
+  font-size: 11px;
+  color: var(--t-gold);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  margin-bottom: 12px;
+  display: block;
+}
+
+.hm-quick-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.hm-quick-btn {
+  padding: 10px 12px;
+  border: 1px solid var(--t-border);
+  border-radius: 10px;
+  font-size: 11px;
+  color: var(--t-text2);
+  text-align: center;
+  line-height: 1.4;
+}
+
+.hm-input-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.hm-input {
+  flex: 1;
+  padding: 10px 14px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid var(--t-border);
+  border-radius: 999px;
+  font-size: 12px;
+  color: var(--t-text);
+  height: 36px;
+}
+
+.hm-send-btn {
+  padding: 8px 20px;
+  background: var(--t-gold);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.hm-reset-row {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.hm-reset-btn {
+  font-size: 11px;
+  color: var(--t-text3);
+  background: none;
+  border: 1px solid var(--t-border);
+  border-radius: 999px;
+  padding: 5px 16px;
+  line-height: 1;
+}
+
+.hm-disclaimer {
+  margin-top: 24px;
+  padding: 12px 16px;
+  font-size: 10px;
+  color: var(--t-text3);
+  line-height: 1.6;
+  text-align: center;
+  border-top: 1px solid var(--t-border);
+}

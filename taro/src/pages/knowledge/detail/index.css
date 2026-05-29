@@ -1,0 +1,156 @@
+.kd-page {
+}
+
+.kd-page-content {
+  padding: 0 0 60px;
+}
+
+.kd-not-found {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  gap: 16px;
+  font-size: 14px;
+  color: var(--t-text3);
+}
+
+.kd-back-link {
+  color: var(--t-gold);
+}
+
+.kd-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--t-border);
+}
+
+.kd-breadcrumb-link {
+  font-size: 12px;
+  color: var(--t-text3);
+}
+
+.kd-breadcrumb-divider {
+  width: 1px;
+  height: 14px;
+  background: var(--t-border);
+}
+
+.kd-breadcrumb-current {
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  color: var(--t-gold);
+}
+
+.kd-content {
+  max-width: 640px;
+  padding: 20px 16px;
+}
+
+.kd-header {
+  margin-bottom: 24px;
+}
+
+.kd-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--t-text);
+  display: block;
+  margin-bottom: 4px;
+}
+
+.kd-sub {
+  font-size: 12px;
+  color: var(--t-gold);
+  letter-spacing: 0.1em;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.kd-brief {
+  font-size: 12px;
+  color: var(--t-text2);
+  line-height: 1.7;
+  display: block;
+}
+
+.kd-section {
+  margin-bottom: 20px;
+  padding: 16px;
+  background: var(--t-bg-card);
+  border: 1px solid var(--t-border);
+  border-radius: 12px;
+}
+
+.kd-section.gold-bg {
+  background: linear-gradient(135deg, rgba(184,146,42,0.06), rgba(184,146,42,0.02));
+  border-color: rgba(184,146,42,0.15);
+}
+
+.kd-section-label {
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  color: var(--t-gold);
+  font-weight: 600;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.kd-section-text {
+  font-size: 13px;
+  color: var(--t-text2);
+  line-height: 1.8;
+  display: block;
+}
+
+.kd-cta {
+  text-align: center;
+  padding: 12px;
+  margin-bottom: 24px;
+  background: var(--t-gold);
+  color: #fff;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.kd-links {
+  margin-bottom: 24px;
+}
+
+.kd-links-label {
+  font-size: 11px;
+  color: var(--t-text3);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.kd-link-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.kd-link-btn {
+  font-size: 11px;
+  padding: 6px 14px;
+  background: rgba(184,146,42,0.06);
+  border: 1px solid rgba(184,146,42,0.12);
+  border-radius: 999px;
+  color: var(--t-gold);
+}
+
+.kd-library-link {
+  text-align: center;
+  padding: 10px;
+  margin-top: 8px;
+  border: 1px solid var(--t-border);
+  border-radius: 999px;
+  font-size: 12px;
+  color: var(--t-text3);
+}

@@ -1,0 +1,3 @@
+.orn { display: flex; align-items: center; justify-content: center; gap: 12px; margin-bottom: 16px; }
+.orn-line { width: 48px; height: 1px; }
+.orn-label { font-size: 11px; letter-spacing: 0.4em; }

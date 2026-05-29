@@ -1,0 +1,220 @@
+.tj-ep-page {
+  padding: 0 0 60px;
+}
+
+.tj-ep-back-row {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--t-border);
+}
+
+.tj-ep-back-link {
+  font-size: 12px;
+  color: var(--t-text3);
+}
+
+.tj-ep-hero {
+  text-align: center;
+  padding: 24px 16px;
+}
+
+.tj-ep-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--t-text);
+  letter-spacing: 0.1em;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.tj-ep-subtitle {
+  font-size: 12px;
+  color: var(--t-text2);
+  line-height: 1.7;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.tj-ep-stats {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: 12px;
+  color: var(--t-text3);
+}
+
+.tj-ep-stat-val {
+  color: var(--t-gold);
+  font-weight: 600;
+}
+
+.tj-ep-stat-divider {
+  color: var(--t-border);
+}
+
+.tj-ep-platform {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.tj-ep-pf-btn {
+  padding: 6px 14px;
+  border: 1px solid var(--t-border);
+  border-radius: 999px;
+  font-size: 12px;
+  color: var(--t-text3);
+}
+
+.tj-ep-pf-btn.active {
+  background: var(--t-gold);
+  border-color: var(--t-gold);
+  color: #fff;
+  font-weight: 600;
+}
+
+.tj-ep-list {
+  padding: 0 16px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tj-ep-card {
+  background: var(--t-bg-card);
+  border: 1px solid var(--t-border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.tj-ep-card.active {
+  border-color: rgba(212,168,67,0.4);
+  box-shadow: 0 0 0 1px rgba(212,168,67,0.15);
+}
+
+.tj-ep-card-header {
+  display: flex;
+  gap: 14px;
+  padding: 16px;
+  align-items: center;
+}
+
+.tj-ep-card-num {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--t-text2);
+  background: rgba(212,168,67,0.08);
+  border-radius: 8px;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.tj-ep-card-num.active {
+  background: var(--t-gold);
+  color: #fff;
+}
+
+.tj-ep-card-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.tj-ep-card-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 2px;
+}
+
+.tj-ep-card-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--t-text);
+}
+
+.tj-ep-card-title.active {
+  color: var(--t-gold);
+}
+
+.tj-ep-card-badge {
+  font-size: 10px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: rgba(212,168,67,0.08);
+  color: var(--t-gold);
+  flex-shrink: 0;
+}
+
+.tj-ep-card-second {
+  font-size: 12px;
+  color: var(--t-text2);
+  display: block;
+}
+
+.tj-ep-card-arrow {
+  font-size: 11px;
+  color: var(--t-text3);
+  flex-shrink: 0;
+  transition: transform 0.25s;
+}
+
+.tj-ep-card-arrow.open {
+  transform: rotate(180deg);
+}
+
+.tj-ep-card-body {
+  border-top: 1px solid var(--t-border);
+}
+
+.tj-ep-player-placeholder {
+  width: 100%;
+  aspect-ratio: 16/9;
+  background: rgba(0,0,0,0.3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.tj-ep-player-text {
+  font-size: 14px;
+  color: var(--t-text3);
+}
+
+.tj-ep-player-hint {
+  font-size: 11px;
+  color: var(--t-text3);
+}
+
+.tj-ep-highlights {
+  padding: 14px 20px;
+}
+
+.tj-ep-highlights-label {
+  font-size: 10px;
+  color: var(--t-gold);
+  letter-spacing: 0.1em;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.tj-ep-highlights-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.tj-ep-highlight-tag {
+  font-size: 10px;
+  padding: 3px 10px;
+  background: rgba(212,168,67,0.06);
+  border: 1px solid rgba(212,168,67,0.1);
+  border-radius: 999px;
+  color: var(--t-text2);
+}

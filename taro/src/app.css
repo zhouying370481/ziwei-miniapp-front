@@ -1,0 +1,21 @@
+page {
+  --t-gold: #d4a843;
+  --t-bg: #0f0f1a;
+  --t-bg-card: #1a1a2e;
+  --t-border: rgba(255,255,255,0.08);
+  --t-text: #e8e6e0;
+  --t-text2: #b0aca4;
+  --t-text3: #7a7670;
+  --t-faint: rgba(255,255,255,0.25);
+
+  background-color: var(--t-bg);
+  color: var(--t-text);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+view, text, scroll-view {
+  box-sizing: border-box;
+}

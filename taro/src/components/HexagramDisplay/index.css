@@ -1,0 +1,148 @@
+.hd-card {
+  background: var(--t-bg-card);
+  border-radius: 12px;
+  border: 1px solid var(--t-border);
+  overflow: hidden;
+}
+
+.hd-card.compact {
+  border-radius: 8px;
+}
+
+.hd-label {
+  display: block;
+  font-size: 11px;
+  color: var(--t-gold);
+  padding: 8px 14px;
+  border-bottom: 1px solid var(--t-border);
+  background: rgba(212, 168, 67, 0.03);
+  letter-spacing: 0.1em;
+}
+
+.hd-body {
+  display: flex;
+  min-height: 120px;
+}
+
+.hd-yao-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 10px 12px;
+  gap: 2px;
+  border-right: 1px solid var(--t-border);
+}
+
+.hd-yao-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hd-yao-pos {
+  font-size: 10px;
+  color: var(--t-text3);
+  width: 22px;
+  text-align: right;
+  font-family: serif;
+}
+
+.hd-yao-bar {
+  display: flex;
+  align-items: center;
+  position: relative;
+  height: 18px;
+}
+
+.hd-yao-bar.yin {
+  width: 48px;
+}
+
+.hd-yao-bar.yang {
+  width: 48px;
+}
+
+.hd-yao-seg {
+  width: calc(50% - 5px);
+  height: 3px;
+  border-radius: 1px;
+  background: var(--t-text);
+}
+
+.hd-yao-gap {
+  width: 10px;
+  flex-shrink: 0;
+}
+
+.hd-yao-full {
+  width: 100%;
+  height: 3px;
+  border-radius: 1px;
+  background: var(--t-text);
+}
+
+.hd-yao-bar.changing .hd-yao-seg,
+.hd-yao-bar.changing .hd-yao-full {
+  background: rgb(239, 68, 68);
+}
+
+.hd-yao-star {
+  position: absolute;
+  right: -18px;
+  font-size: 11px;
+  color: rgb(239, 68, 68);
+}
+
+.hd-info-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 12px;
+  min-width: 0;
+}
+
+.hd-tri-symbols {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 4px;
+}
+
+.hd-tri-icon {
+  font-size: 18px;
+  line-height: 1;
+}
+
+.hd-name {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--t-text);
+  letter-spacing: 0.05em;
+  margin-bottom: 2px;
+  display: block;
+}
+
+.hd-comp {
+  font-size: 10px;
+  color: var(--t-text3);
+  margin-bottom: 4px;
+  display: block;
+}
+
+.hd-meaning {
+  font-size: 12px;
+  color: var(--t-text2);
+  line-height: 1.6;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.hd-ni-line {
+  font-size: 12px;
+  line-height: 1.6;
+  display: block;
+}
+
+.hd-ni-label {
+  color: var(--t-gold);
+}

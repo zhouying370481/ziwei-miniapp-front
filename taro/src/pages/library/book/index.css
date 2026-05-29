@@ -1,0 +1,14 @@
+.lb-page { padding: 0 0 60px; }
+.lb-not-found { display: flex; align-items: center; justify-content: center; min-height: 60vh; color: var(--t-text3); font-size: 14px; }
+.lb-header { padding: 20px 16px; border-bottom: 1px solid var(--t-border); }
+.lb-dynasty { font-size: 11px; color: var(--t-gold); letter-spacing: 0.1em; display: block; margin-bottom: 6px; }
+.lb-title { font-size: 24px; font-weight: 700; color: var(--t-text); display: block; margin-bottom: 4px; }
+.lb-author { font-size: 12px; color: var(--t-text3); display: block; margin-bottom: 10px; }
+.lb-intro { font-size: 13px; color: var(--t-text2); line-height: 1.7; display: block; margin-bottom: 8px; }
+.lb-stats { font-size: 11px; color: var(--t-text3); display: block; }
+.lb-chapters { padding: 16px; }
+.lb-section-label { font-size: 11px; color: var(--t-text3); font-weight: 600; letter-spacing: 0.1em; display: block; margin-bottom: 12px; }
+.lb-chapter-card { background: var(--t-bg-card); border: 1px solid var(--t-border); border-radius: 10px; padding: 14px; margin-bottom: 8px; }
+.lb-chapter-title { font-size: 14px; font-weight: 600; color: var(--t-text); display: block; }
+.lb-chapter-sub { font-size: 11px; color: var(--t-gold); letter-spacing: 0.05em; display: block; margin-top: 2px; }
+.lb-chapter-count { font-size: 11px; color: var(--t-text3); display: block; margin-top: 4px; }

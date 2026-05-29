@@ -1,0 +1,59 @@
+version: '3.8'
+
+services:
+  # 后端服务
+  ziwei-server:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - DATABASE_URL=postgresql://ziwei:ZiWei@2026#Db!@postgres:5432/ziwei_prod
+      - PRIMARY_PROVIDER=${PRIMARY_PROVIDER:-deepseek}
+      - PRIMARY_BASE_URL=${PRIMARY_BASE_URL:-https://api.deepseek.com/v1}
+      - PRIMARY_API_KEY=${PRIMARY_API_KEY}
+      - PRIMARY_MODEL=${PRIMARY_MODEL:-deepseek-v4-flash}
+      - PROVIDER1_PROVIDER=${PROVIDER1_PROVIDER:-dashscope}
+      - PROVIDER1_BASE_URL=${PROVIDER1_BASE_URL:-https://dashscope.aliyuncs.com/compatible-mode/v1}
+      - PROVIDER1_API_KEY=${PROVIDER1_API_KEY}
+      - PROVIDER1_MODEL=${PROVIDER1_MODEL:-qwen3.6-plus}
+      - JWT_SECRET=${JWT_SECRET}
+      - WECHAT_APPID=${WECHAT_APPID}
+      - WECHAT_SECRET=${WECHAT_SECRET}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # PostgreSQL 数据库
+  postgres:
+    image: postgres:15-alpine
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    environment:
+      - POSTGRES_USER=ziwei
+      - POSTGRES_PASSWORD=ZiWei@2026#Db!
+      - POSTGRES_DB=ziwei_prod
+      - POSTGRES_INITDB_ARGS=--encoding=UTF-8 --locale=C
+    ports:
+      - "5432:5432"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ziwei -d ziwei_prod"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    command: ["postgres", "-c", "log_statement=all", "-c", "log_min_duration_statement=0"]
+
+volumes:
+  postgres_data:
+    driver: local
+
+networks:
+  default:
+    name: ziwei-network

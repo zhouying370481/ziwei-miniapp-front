@@ -1,0 +1,183 @@
+.bf-container {
+  padding: 28px 24px;
+  background: var(--t-bg-card);
+  border-radius: 24px;
+  border: 1px solid var(--t-border);
+  backdrop-filter: blur(20px);
+}
+
+.bf-title {
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 0.4em;
+  color: var(--t-gold);
+  margin-bottom: 24px;
+  font-weight: 500;
+}
+
+.bf-section {
+  margin-bottom: 18px;
+}
+
+.bf-label {
+  display: block;
+  font-size: 11px;
+  color: var(--t-text2);
+  margin-bottom: 8px;
+  letter-spacing: 0.05em;
+}
+
+.bf-row {
+  display: flex;
+  gap: 8px;
+}
+
+.bf-two-col > * { flex: 1; }
+.bf-three-col > * { flex: 1; }
+
+.bf-toggle {
+  gap: 8px;
+}
+
+.bf-toggle-btn {
+  flex: 1;
+  padding: 10px;
+  border-radius: 14px;
+  font-size: 13px;
+  font-weight: 500;
+  text-align: center;
+  border: 1px solid var(--t-border);
+  background: var(--t-bg);
+  color: var(--t-text3);
+  transition: all 0.2s;
+}
+
+.bf-toggle-btn.active {
+  background: rgba(212, 168, 67, 0.1);
+  border-color: rgba(212, 168, 67, 0.6);
+  color: var(--t-gold);
+}
+
+.bf-toggle-btn.active-male {
+  background: rgba(37, 99, 235, 0.08);
+  border-color: rgba(37, 99, 235, 0.6);
+  color: rgba(37, 99, 235, 0.95);
+}
+
+.bf-toggle-btn.active-female {
+  background: rgba(225, 29, 72, 0.08);
+  border-color: rgba(225, 29, 72, 0.6);
+  color: rgba(225, 29, 72, 0.95);
+}
+
+.bf-picker {
+  padding: 10px 14px;
+  border-radius: 14px;
+  font-size: 13px;
+  background: var(--t-bg);
+  border: 1px solid var(--t-border);
+  color: var(--t-text);
+  text-align: center;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.bf-picker.placeholder {
+  color: var(--t-text3);
+}
+
+.bf-hint {
+  font-size: 10px;
+  color: var(--t-text3);
+  margin-top: 5px;
+  display: block;
+}
+
+.bf-time-panel {
+  border-radius: 14px;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--t-border);
+  transition: opacity 0.2s;
+}
+
+.bf-time-panel.dimmed {
+  opacity: 0.45;
+}
+
+.bf-solar-result {
+  text-align: center;
+  padding: 6px 0 2px;
+}
+
+.bf-solar-label {
+  font-size: 10px;
+  color: var(--t-text3);
+}
+
+.bf-solar-value {
+  font-size: 15px;
+  color: var(--t-gold);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+.bf-solar-range {
+  font-size: 10px;
+  color: var(--t-text3);
+  margin-left: 4px;
+}
+
+.bf-checkrow {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 8px;
+}
+
+.bf-checkbox {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  border: 1px solid var(--t-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.bf-checkbox.checked {
+  background: var(--t-gold);
+  border-color: var(--t-gold);
+}
+
+.bf-checkmark {
+  font-size: 10px;
+  color: #fff;
+  font-weight: bold;
+}
+
+.bf-checklabel {
+  font-size: 10px;
+  color: var(--t-text3);
+  flex: 1;
+}
+
+.bf-submit {
+  width: 100%;
+  padding: 14px;
+  border-radius: 16px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-align: center;
+  background: linear-gradient(135deg, #b07820, #d4a843);
+  color: #08080a;
+  border: none;
+  margin-top: 8px;
+}
+
+.bf-submit[disabled] {
+  opacity: 0.6;
+}

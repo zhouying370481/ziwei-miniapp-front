@@ -1,0 +1,7 @@
+.ldots { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 20px 0; }
+.ldots-anim { display: flex; gap: 4px; }
+.ldots-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--t-gold); animation: ldots-b 1.2s infinite; }
+.ldots-dot2 { animation-delay: 0.2s; }
+.ldots-dot3 { animation-delay: 0.4s; }
+.ldots-text { font-size: 12px; color: var(--t-text3); }
+@keyframes ldots-b { 0%,80%,100% { opacity: 0.3; transform: scale(0.8); } 40% { opacity: 1; transform: scale(1); } }

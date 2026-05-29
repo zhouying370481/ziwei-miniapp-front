@@ -1,0 +1,8 @@
+.aict { line-height: 1.9; }
+.aict-section { margin-top: 10px; margin-bottom: 4px; }
+.aict-section-title { font-size: 14px; font-weight: 600; color: var(--t-gold); display: block; }
+.aict-gap { height: 8px; }
+.aict-line { font-size: 13px; color: var(--t-text2); line-height: 1.8; display: block; }
+.aict-bold { font-weight: 600; color: var(--t-text); }
+.aict-cursor { display: inline-block; width: 2px; height: 14px; background: var(--t-gold); margin-left: 2px; animation: aict-blink 0.8s step-end infinite; vertical-align: text-bottom; }
+@keyframes aict-blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
